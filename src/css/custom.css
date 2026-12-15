@@ -4,6 +4,8 @@
  * work well for content-centric websites.
  */
 
+@import 'react-tweet/theme.css';
+
 /* You can override the default Infima variables here. */
 :root {
   --ifm-color-primary-base: 188 100%;

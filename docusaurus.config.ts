@@ -12,9 +12,8 @@ const config: Config = {
 
   onBrokenLinks: 'throw',
   onBrokenAnchors: 'warn',
-  onBrokenMarkdownLinks: 'warn',
   onDuplicateRoutes: 'warn',
-
+  
   i18n: {
     defaultLocale: 'ja',
     locales: ['ja']
@@ -85,7 +84,10 @@ const config: Config = {
   } satisfies Preset.ThemeConfig,
 
   markdown: {
-    mermaid: true
+    mermaid: true,
+    hooks: {
+      onBrokenMarkdownLinks: 'warn',
+    },
   },
 
   themes: [
